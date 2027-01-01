@@ -1,0 +1,10 @@
+{
+  "client_id": "https://artpsybot.github.io/qwen-mcp-client/qwen-client-metadata.json",
+  "client_name": "Qwen Code",
+  "client_uri": "https://qwen.ai",
+  "redirect_uris": ["http://localhost:7777/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp.samokat.showcase:view mcp.samokat.address:update mcp.samokat.cart:update mcp.samokat.cart:checkout"
+}
